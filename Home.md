@@ -34,7 +34,7 @@ Este proyecto implementa un sistema de gestión de productos basado en microserv
 
 ## 🧠 Diagrama UML 
 
-![aaa](Captura_de_pantalla_2025-04-13_191929)
+![image](https://github.com/user-attachments/assets/5e85e020-fef7-4bf6-91c5-767395bf4871)
 
 
 ---
